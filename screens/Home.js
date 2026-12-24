@@ -1,5 +1,6 @@
+import { SafeAreaView } from "react-native-safe-area-context";
 import { useStoreState } from "easy-peasy";
-import { SafeAreaView, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 
 const Home = ({navigation}) => {
 

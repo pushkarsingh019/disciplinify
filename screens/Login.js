@@ -1,4 +1,5 @@
-import { ScrollView, StyleSheet, Text, TextInput, View, SafeAreaView, TouchableOpacity } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { ScrollView, StyleSheet, Text, TextInput, View, TouchableOpacity } from "react-native";
 import { useState } from "react";
 import applicationState from "../lib/store";
 import { useStoreActions } from "easy-peasy";
